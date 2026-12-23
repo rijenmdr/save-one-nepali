@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #17130f;
+  --color-foreground: #f1e6cc;
+  --color-amber: #ffc21b;
+  --color-amber-soft: #f3ce83;
+}
+
+:root {
+  --background: #17130f;
+  --foreground: #f1e6cc;
+  --amber: #ffc21b;
+  --amber-soft: #f3ce83;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--background);
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at 50% 20%, rgba(255, 194, 27, 0.07), transparent 32rem),
+    var(--background);
+  color: var(--foreground);
+}
+
+button,
+a {
+  font: inherit;
+}
+
+::selection {
+  background: var(--amber);
+  color: var(--background);
+}
