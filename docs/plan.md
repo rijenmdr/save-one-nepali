@@ -2,7 +2,7 @@
 
 **Status:** Agreed in a grilling/planning session on 2026-12-22. Implementation has not started.
 **Working title:** Save One: Nepali Music (repo: `save-one`)
-**Current phase:** Approved shortlist → prepare dataset → DB → Features.
+**Current phase:** Phase 2 provisional dataset prepared → DB → Features.
 
 This document is the source of truth for product, data, architecture, and build-order decisions. Future sessions must read it first and update it (or add ADRs) when decisions change.
 

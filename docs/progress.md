@@ -37,14 +37,15 @@ Updated: 2026-12-23
 - [x] User-provided nominations captured in `docs/research/dataset/user-nominations-1980-2026.md`, with uncertain years and credits, genre-review caveats, and open slots recorded separately from the evidence audits.
 - [x] Removed the redundant dataset research README; the plan and review sheet retain the curation and approval instructions.
 - [x] User approved the current shortlist as it stands, including its open slots and provisional details (ADR-0006).
+- [x] Approved 1980–2025 shortlist converted to `src/data/songs.json` with 224 provisional entries and no invented replacements for six open slots.
+- [x] Zod dataset schema, typed song accessors and validation tests added under `src/lib/songs/` (ADR-0007).
 
 ## Next steps (in order)
 
-1. Phase 2: prepare and validate app data from the approved shortlist, preserving unknown or uncertain details and supporting years with fewer than five songs. Keep preview IDs/artwork out until platform-term and rights questions are resolved.
-2. Correct factual and genre issues as they are found; assign `popularPickId` only when comparative evidence supports it.
-3. Phase 3: Neon + Drizzle schema/migrations, `.env.example`, vote server action/route and threshold aggregation.
-4. Phase 4: implement features in slices (shell/tokens → landing → year gameplay → results/share → DB votes).
-5. Phase 5: tests, accessibility/reduced-motion audit and Vercel deploy.
+1. Correct factual and genre issues as they are found; assign `popularPickId` only when comparative evidence supports it.
+2. Phase 3: Neon + Drizzle schema/migrations, `.env.example`, vote server action/route and threshold aggregation.
+3. Phase 4: implement features in slices (shell/tokens → landing → year gameplay → results/share → DB votes/community picks).
+4. Phase 5: tests, accessibility/reduced-motion audit and Vercel deploy.
 
 ## Open questions / blockers
 
