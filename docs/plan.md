@@ -2,7 +2,7 @@
 
 **Status:** Agreed in a grilling/planning session on 2026-12-22. Implementation has not started.
 **Working title:** Save One: Nepali Music (repo: `save-one`)
-**Current phase:** Research findings pending → then Standards/Scaffold → Dataset approval → DB → Features.
+**Current phase:** Approved shortlist → prepare dataset → DB → Features.
 
 This document is the source of truth for product, data, architecture, and build-order decisions. Future sessions must read it first and update it (or add ADRs) when decisions change.
 
@@ -143,14 +143,16 @@ Per-year metadata:
 
 ### 4.3 Curation standard
 
+- The user approved the current shortlist as it stands on 2026-12-23, including six open slots and provisional metadata. Five songs per year remains a target, not a condition for proceeding; uncertain facts and popularity must not be presented as verified. See ADR-0006.
+- Discovery drafts may use provisional Google AI and user-provided nominations, including research leads for 2026, without treating them as verified facts or changing the 1980-2025 launch range. Exclude Nepali lok geet from the candidate shortlist; review borderline genre classifications. See ADR-0005.
 - 5 candidate songs per year for 1980–2025 first pass (~230 entries), expandable to 8 later.
 - Selection driven by **popularity** (user directive) using a documented blend of public signals:
   - YouTube view counts as a primary proxy, especially for pre-streaming eras.
   - Verifiable chart/streaming data where it exists.
   - Cited Wikipedia/news mentions and Google/search-interest signals.
   - Older years may include documented cultural-impact picks when hard numbers are missing.
-- Every pick has recorded popularity evidence and citations. No undocumented picks.
-- First pass: AI-researched draft with citations → **user reviews/approves or swaps entries** before the dataset is locked.
+- Record available citations and popularity evidence honestly; leave missing evidence unresolved until it can be supplied.
+- The approved shortlist may be corrected or supplemented later without treating the existing provisional metadata as verified.
 
 ### 4.4 Research-dependent items (pending `docs/research-nepali-music.md`)
 
@@ -258,7 +260,7 @@ Maintain these files:
 
 1. **Phase 0 — Research:** finish `docs/research-nepali-music.md` (background agent).
 2. **Phase 1 — Docs/scaffold:** write `AGENTS.md`, `docs/coding-standards.md`, `docs/architecture.md`, `docs/progress.md`, initial ADRs; migrate repo from Vite starter to Next.js App Router + TypeScript + Tailwind v4 + shadcn + ESLint/Prettier + CI. Remove unused Vite starter files/assets. No feature code before standards + data approval.
-3. **Phase 2 — Dataset:** research-backed first pass of `src/data/songs.json` (5/year, 1980–2025), era chapters and genre vocabulary from research, citations + popularity evidence + preview offsets where possible, plus CSV/review sheet; **user approves/swaps picks** before locking.
+3. **Phase 2 — Dataset:** prepare `src/data/songs.json` from the approved shortlist for 1980–2025, including years with fewer than five songs; record uncertain details and available evidence without claiming verification. Resolve media rights before adding player assets.
 4. **Phase 3 — DB:** Neon Postgres + Drizzle `votes` schema/migrations, env example, vote API/server action, threshold aggregation.
 5. **Phase 4 — Features (vertical slices):** design tokens + shell → landing (year cards/range/Play Now) → year gameplay (auto-tour, deck player, save/edit, navigation) → results + share → DB votes/community picks.
 6. **Phase 5 — Quality/launch:** tests (schema/logic/RTL/Playwright E2E), accessibility audit, reduced-motion check, Vercel deploy.
@@ -269,7 +271,7 @@ Maintain these files:
 
 - Next.js App Router + strict TypeScript; migrate off Vite before features.
 - Tailwind v4 + shadcn (themed); bespoke retro visuals.
-- 1980–2025; 5 songs/year first pass; popularity-driven, sourced, user-approved.
+- 1980–2025; user-approved shortlist, five songs/year target, with uncertain evidence clearly identified.
 - Bilingual EN/NE with route locales.
 - Spotify embeds primary + YouTube fallback; no hosted audio.
 - Dark retro tuner landing, no images, year-card contiguous range.

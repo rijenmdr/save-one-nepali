@@ -4,6 +4,8 @@
 **Prepared:** 2026-12-22  
 **Coverage target:** 46 years × 5 candidates = 230 candidate slots.
 
+**Update 2026-12-23:** The user approved the separate [current shortlist](research/dataset/user-nominations-1980-2026.md) as it stands, including open slots and provisional details. This older evidence audit remains a reference, not a further approval gate. See ADR-0006.
+
 ## How to review this draft
 
 These nominations are starting points, not assertions that the songs are the five most popular in their year. The source record currently supports only a small number of specific title/year pairings. Album-level sales and historical coverage are not song-level popularity metrics; they are identified as such below. Please mark each nomination **keep**, **swap**, or **reject**, and suggest missing songs. A year is not ready for approval until it has five candidates, verified original-release-year evidence, and cited popularity evidence for every candidate.
@@ -41,6 +43,22 @@ Audio, cover art, and player IDs are deliberately omitted. The research brief fo
 | youtube-indie   | 2016, 2018–2019                  | Seeded (1/5 each); year and popularity evidence need primary-source verification.                                  |
 | platform-native | 2020–2023, 2025                  | No song-level nominations yet; capture date-stamped official-platform signals rather than search snippets.         |
 | platform-native | 2024                             | Seeded (1/5); year and popularity evidence need primary-source verification.                                       |
+
+## Decade evidence audits
+
+The research-first audits below preserve weak or missing evidence instead of filling review slots with guesses:
+
+- [`docs/research/1980-1989-shortlist.md`](research/1980-1989-shortlist.md) — 1985 is the only seeded year; the remaining 49 slots are open.
+- [`docs/research/1990-1999-shortlist.md`](research/1990-1999-shortlist.md) — named 1993/1995/1998 seeds are separated from unresolved slots.
+- [`docs/research/2000-2009-shortlist.md`](research/2000-2009-shortlist.md) — official Nepathya and album/press records provide limited seeds; most years remain open.
+- [`docs/research/2010-2019-shortlist.md`](research/2010-2019-shortlist.md) — Yama Buddha, Nepathya, and Sajjan Raj Vaidya provide limited seeds; unsupported tracks stay open.
+- [`docs/research/2020-2025-shortlist.md`](research/2020-2025-shortlist.md) — 2024 has press-backed nominations; 2020–2023 and 2025 remain open pending stronger evidence.
+
+No audio IDs, cover URLs, artwork URLs, or preview offsets are included in any audit. A row marked `NOT VERIFIED` is a research gap, not a candidate.
+
+## 1980–1989 evidence update
+
+See [`docs/research/1980-1989-shortlist.md`](research/1980-1989-shortlist.md) for the first-pass decade audit. It verifies `Kahile Kahin — Classical Guitar Society` for 1985 at song/album level, but finds no complete five-song original-release-and-popularity record for any 1980–1989 year. The 49 remaining slots in the decade are intentionally open rather than populated by guessed titles, reissue dates, or upload dates.
 
 ## Source notes
 
